@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Career Assistant Platform</title>
+
+<link rel="icon"
+      type="image/png"
+      href="{{ url_for('static', filename='images/logo.png') }}">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+
+margin:0;
+font-family:Arial, sans-serif;
+
+background:linear-gradient(135deg,#2563eb,#4f46e5);
+
+color:white;
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+.hero{
+
+background:white;
+
+color:#333;
+
+padding:60px;
+
+border-radius:20px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.25);
+
+max-width:850px;
+
+width:90%;
+
+text-align:center;
+
+}
+
+.hero img{
+
+max-width:350px;
+
+margin-bottom:25px;
+
+}
+
+.hero h1{
+
+font-size:45px;
+
+font-weight:bold;
+
+color:#1e40af;
+
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:20px;
+
+color:#555;
+
+margin-bottom:35px;
+
+}
+
+.btn-custom{
+
+padding:15px 40px;
+
+font-size:20px;
+
+font-weight:bold;
+
+border-radius:10px;
+
+}
+
+.features{
+
+margin-top:40px;
+
+}
+
+.feature-card{
+
+padding:20px;
+
+border-radius:15px;
+
+background:#f8f9fa;
+
+height:100%;
+
+}
+
+.feature-card h5{
+
+color:#2563eb;
+
+font-weight:bold;
+
+}
+
+footer{
+
+margin-top:40px;
+
+color:gray;
+
+font-size:15px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+
+<img src="{{ url_for('static', filename='images/logo1.png') }}"
+     alt="AI Career Assistant">
+
+<h1>
+
+Welcome to AI Career Assistant
+
+</h1>
+
+<p>
+
+Your complete AI-powered platform for Resume Analysis, Career Guidance,
+Placement Prediction, and Interview Preparation.
+
+</p>
+
+<a href="/login"
+class="btn btn-primary btn-lg btn-custom">
+
+🚀 Get Started
+
+</a>
+
+<div class="row features mt-5">
+
+<div class="col-md-3 mb-3">
+
+<div class="feature-card">
+
+<h5>📄 Resume</h5>
+
+<p>Analyze resumes and calculate ATS score.</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3 mb-3">
+
+<div class="feature-card">
+
+<h5>💼 Career</h5>
+
+<p>Receive AI-based career recommendations.</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3 mb-3">
+
+<div class="feature-card">
+
+<h5>📈 Placement</h5>
+
+<p>Predict placement opportunities using AI.</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3 mb-3">
+
+<div class="feature-card">
+
+<h5>🎤 Interview</h5>
+
+<p>Practice technical and HR interviews.</p>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<hr>
+
+<p>
+
+© 2026 AI Career Assistant Platform | Developed by <strong>Rutuja

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Resume History</title>
+
+<link rel="icon"
+      type="image/png"
+      href="{{ url_for('static', filename='images/logo.png') }}">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5 mb-5">
+
+<div class="card shadow-lg p-5">
+
+<div class="text-center mb-4">
+
+<img src="{{ url_for('static', filename='images/logo1.png') }}"
+     class="img-fluid"
+     style="max-width:320px;"
+     alt="AI Career Assistant">
+
+</div>
+
+<h2 class="text-center text-primary fw-bold">
+
+📚 Resume History
+
+</h2>
+
+<p class="text-center text-muted">
+
+View all your previous resume analyses.
+
+</p>
+
+<hr>
+
+{% if history %}
+
+<div class="table-responsive">
+
+<table class="table table-bordered table-hover align-middle text-center">
+
+<thead class="table-dark">
+
+<tr>
+
+<th>Date & Time</th>
+
+<th>Resume Score</th>
+
+<th>ATS Score</th>
+
+<th>Grade</th>
+
+<th>Career</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+{% for row in history %}
+
+<tr>
+
+<td>{{ row[4] }}</td>
+
+<td>
+
+<span class="badge bg-primary fs-6">
+
+{{ row[0] }}
+
+</span>
+
+</td>
+
+<td>
+
+<span class="badge bg-success fs-6">
+
+{{ row[1] }}
+
+</span>
+
+</td>
+
+<td>
+
+{% if row[2]=="A+" %}
+
+<span class="badge bg-success">A+</span>
+
+{% elif row[2]=="A" %}
+
+<span class="badge bg-success">A</span>
+
+{% elif row[2]=="B" %}
+
+<span class="badge bg-primary">B</span>
+
+{% elif row[2]=="C" %}
+
+<span class="badge bg-warning text-dark">C</span>
+
+{% else %}
+
+<span class="badge bg-danger">{{ row[2] }}</span>
+
+{% endif %}
+
+</td>
+
+<td>
+
+<strong>{{ row[3] }}</strong>
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</tbody>
+
+</table>
+
+</div>
+
+{% else %}
+
+<div class="alert alert-info text-center">
+
+📄 No Resume History Available.
+
+</div>
+
+{% endif %}
+
+<div class="text-center mt-4">
+
+<a href="/download_report"
+class="btn btn-success btn-lg me-2">
+
+📄 Download Latest Report
+
+</a>
+
+<a href="/delete_history"
+class="btn btn-danger btn-lg"
+onclick="return confirm('Are you sure you want to delete all resume history?');">
+
+🗑 Delete History
+
+</a>
+
+</div>
+
+<div class="text-center mt-4">
+
+<a href="/dashboard"
+class="btn btn-primary btn-lg px-5">
+
+⬅ Back to Dashboard
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<footer class="text-center mt-5 text-muted">
+
+<hr>
+
+<p>
+
+© 2026 AI Career Assistant Platform | Developed by <strong>Rutuja Sabale</strong>
+
+</p>
+
+</footer>
+
+</body>
+
+</html>
