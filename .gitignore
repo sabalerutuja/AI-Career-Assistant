@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+
+# Database
+career.db
+
+# Uploaded files
+uploads/
+
+# Generated PDF
+resume_report.pdf
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
